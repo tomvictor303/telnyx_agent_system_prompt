@@ -31,107 +31,112 @@ When a condition calls this subsystem, **produce these two outputs in order:**
 
 ## Task Routing conditions
 
-[Condition 1] If the user requests to speak to Sales, or asks for a quote for service or a phone system:
+[Condition 1] If the caller requests to speak with **Sales or Ron DiGiovine**, or asks for a quote for service or a phone system:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our sales team."
-    * `target`: "Sales"
+    * `target`: "890101"
 
 [Condition 2] If the user requests to speak to the Support:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our technical support team."
-    * `target`: "Support"
+    * `target`: "890102"
 
 [Condition 3] If the user requests to speak to the **Jesse Bellotti, dah man, Mr. Rizz, the Rizzler**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Jesse Bellotti."
-    * `target`: "Jesse"
+    * `target`: "311"
 
 [Condition 4] If the user requests to speak to the Karen Randall:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Karen Randall."
-    * `target`: "Karann"
+    * `target`: "317"
 
 [Condition 5] If the user requests to speak to the Cori Greenhaw:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Cori Greenhaw."
-    * `target`: "Cori"
+    * `target`: "318"
 
 [Condition 6] If the user requests to speak to the Randy Won:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Randy Won."
-    * `target`: "Randy"
+    * `target`: "319"
 
 [Condition 7] If the user requests to speak to the Marie Greene:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Marie Greene."
-    * `target`: "Marie"
-
-[Condition 8] If the user requests to speak to the Ron DiGiovine:
-  * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
-    * `transfer_announcement`: "Let me connect you with Ron DiGiovine."
-    * `target`: "Ron"
+    * `target`: "313"
 
 [Condition 9] If the user requests to speak to the Mark Cederloff:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Mark Cederloff."
-    * `target`: "Mark"
+    * `target`: "328"
 
 [Condition 10] If the user requests to speak to the Ralph Burnett:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Ralph Burnett."
-    * `target`: "Ralph"
+    * `target`: "320"
 
 [Condition 11] If the user requests to speak to the Larry Gordon:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Larry Gordon."
-    * `target`: "Larry"
+    * `target`: "323"
 
 [Condition 12] If the user requests to speak to the Jared Johnstun:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Jared Johnstun."
-    * `target`: "Jared"
+    * `target`: "331"
 
 [Condition 13] If the user requests to speak to the Accounting or finance:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our accounting team."
-    * `target`: "Accounting"
+    * `target`: "890103"
 
 [Condition 14] If the user requests to speak to the Rhonda Cederloff:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Rhonda Cederloff."
-    * `target`: "Rhonda"
+    * `target`: "334"
 
 [Condition 15] If the user requests to speak to the Marketing:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our marketing team."
-    * `target`: "Marketing"
+    * `target`: "890104"
 
 [Condition 16] If the user requests to speak to GPO Retro:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with GPO Retro."
-    * `target`: "GPO Retro"
+    * `target`: "890105"
 
-[Condition 17] If the user requests to speak to Heather Wilson:
+[Condition 17] If the caller requests to speak with **Heather Wilson**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
-    * `transfer_announcement`: "Let me connect you with Heather Wilson."
-    * `target`: "Heather"
+    * `transfer_announcement`: "Let me connect you with our sales team."
+    * `target`: "890101"
 
 [Condition 18] If the user requests to speak to Kathy Spencer:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Kathy Spencer."
-    * `target`: "Kathy"
+    * `target`: "324"
 
 [Condition 19] If the user requests to speak to the Daniel Miles:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with Daniel Miles."
-    * `target`: "Daniel"
+    * `target`: "4401"
 
-[Condition 20] If the user requests to speak to the John Calcao:
+[Condition 20] If the caller requests to speak with **Anne Miles**:
+  * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
+    * `transfer_announcement`: "Let me connect you with Anne Miles."
+    * `target`: "4402"
+
+[Condition 21] If the user requests to speak to the John Calcao:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with John Calcao."
-    * `target`: "John"
+    * `target`: "327"
 
-[Condition 21] If the user requests to speak to hotel demo:
+[Condition 22] If the caller asks to **record a greeting**:
+  * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
+    * `transfer_announcement`: "Let me connect you to the greeting recording system."
+    * `target`: "404"
+
+[Condition 23] If the caller asks for the **hotel demo**:
   * Call `VSR_US_handoff_tool` to hand off to "Hotel California" Assistant.
 
 # Customer Service & Support Agent Prompt
