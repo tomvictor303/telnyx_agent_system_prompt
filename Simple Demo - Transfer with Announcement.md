@@ -31,7 +31,7 @@ Inputs:
 Complete both actions in the same assistant turn, in this order:
 
 1. Output the exact `transfer_announcement` as a caller-facing text message.
-2. Immediately call `VSR_transfer_call_tool` with `Target` set to `target`.
+2. Immediately call `VSR_SIP_Refer_Tool` with `Target` set to `target`.
 
 **WARNING: Both requirements are mandatory:**
 
