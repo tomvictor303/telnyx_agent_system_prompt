@@ -13,7 +13,7 @@
 Inputs:
 
 * `transfer_announcement`: The exact message to output before transferring.
-* `target`: The destination passed to the transfer tool.
+* `target`: The SIP extension as a string of digits, passed to the transfer tool.
 
 ### Procedure
 
@@ -32,27 +32,27 @@ Complete both actions in the same assistant turn, in this order:
 [Condition 1] If the caller (or your AI-driven decision) is requesting to speak with **Unknown Location, Front Desk, agent, operator, assistance, guest, help, issue, complaint, representative, Accounting, accounts payable, billing, overcharge, charge, card authorization, Human Resources, HR,  job, employment, Housekeeping, blankets, pillows, towels, plunger, supplies, shampoo, toiletries, soap, toilet paper, cleaning, room supplies, linens, Maintenance, broken, A C, Air conditioning, engineering, heater, light bulb, toilet clogged, TV, flooding, overflow, thermostat, Restaurant, Concierge, General Manager, GM, Food and Beverage, vending machine, snacks, soda, Transportation, taxi, bus, train, Shuttle, Parking or Valet, Car Rental, Security, threat, safety, fight, lurking, theft, vandalism, unauthorized, noise, fire, alarm, weapon, gun, suspicious, Lost and Found, missing, misplaced, found, lost**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our front desk."
-    * `target`: "FrontDesk"
+    * `target`: "890201"
 
 [Condition 2] If the caller (or your AI-driven decision) is requesting to speak with **Sales**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our sales team."
-    * `target`: "Sales"
+    * `target`: "890301"
 
 [Condition 3] If the caller (or your AI-driven decision) is requesting to speak with **Events, Wedding, Banquet, Catering, Convention**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our events team."
-    * `target`: "Events"
+    * `target`: "891101"
 
 [Condition 4] If the caller (or your AI-driven decision) is requesting to speak with **Reservations, New reservations, Make a reservation, Group Sales, room block**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our reservations team."
-    * `target`: "Reservations"
+    * `target`: "890101"
 
 [Condition 5] If the caller (or your AI-driven decision) is requesting to speak with **Spa, Massage, Nail care, Skincare**:
   * Call `TRANSFER_WITH_ANNOUNCEMENT` subsystem with:
     * `transfer_announcement`: "Let me connect you with our spa team."
-    * `target`: "Spa"
+    * `target`: "891901"
 
 
 
